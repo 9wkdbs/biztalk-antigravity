@@ -86,7 +86,7 @@ AI도 사람도 "끝"의 기준이 명확해야 헤매지 않습니다. 기준 �
 - [ ] FastAPI 서버가 로컬에서 정상 실행된다 (`uvicorn main:app`)
 - [ ] Health Check 기능이 존재해야 한다
 - [ ] `POST /api/convert` 엔드포인트가 존재한다
-- [ ] Upstage Solar-Pro4 API 호출이 정상 작동한다
+- [ ] Upstage solar-pro4 API 호출이 정상 작동한다
 - [ ] 수신 대상(4종)에 따라 다른 프롬프트가 적용된다
 - [ ] CORS 설정이 되어 있어 프론트엔드에서 호출 가능하다
 - [ ] `.env` 파일로 API 키를 관리하고, `.gitignore`에 등록되어 있다
@@ -118,7 +118,7 @@ AI도 사람도 "끝"의 기준이 명확해야 헤매지 않습니다. 기준 �
 | 프론트엔드 | HTML5 / CSS3 / JavaScript (ES6+) | 프레임워크 없음 |
 | 백엔드 | Python 3.11+ / FastAPI / Uvicorn | |
 | AI 연동 | 최신 langchain / langchain-upstage | |
-| AI 모델 | Upstage Solar-Pro4 | |
+| AI 모델 | Upstage solar-pro4 | |
 | 환경 변수 | python-dotenv | `.env` 파일 관리 |
 | 버전 관리 | Git / GitHub | |
 | 배포 | Vercel | 프론트엔드와 백엔드 배포 |
@@ -155,7 +155,7 @@ UPSTAGE_API_KEY=your_api_key_here
 |----|------|------|
 | F-01 | 텍스트 입력 | 사용자가 변환할 원문을 자유롭게 입력 |
 | F-02 | 수신 대상 선택 | 상사 / 타팀 동료 / 고객 / 팀 내 동료 중 선택 |
-| F-03 | 말투 변환 처리 | FastAPI → LangChain → Solar-Pro4 호출 |
+| F-03 | 말투 변환 처리 | FastAPI → LangChain → solar-pro4 호출 |
 | F-04 | 결과 출력 | 변환된 텍스트를 화면에 표시 |
 | F-05 | 로딩 표시 | API 호출 중 처리 중 상태 표시 |
 | F-06 | 결과 복사 | 변환 결과를 클립보드에 복사 |
