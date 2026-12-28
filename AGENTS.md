@@ -124,10 +124,10 @@ biztalk_antigravity/
 구현 및 수정 후에는 아래 항목을 기준으로 동작을 검증합니다.
 
 ### 백엔드 검증
-- [ ] `GET /health` → `200 OK` (`{"status": "ok"}`)
-- [ ] `POST /api/convert` → 요청(`text`, `target_audience`)에 대해 `converted_text`, `target_audience`, `original_text` 반환 (`422`/`500` 에러 처리 포함)
-- [ ] `GET /docs` → Swagger UI 정상 접근
-- [ ] CORS 설정 및 정적 페이지(`index.html`) 라우팅 정상 동작
+- [x] `GET /health` → `200 OK` (`{"status": "ok"}`)
+- [x] `POST /api/convert` → 요청(`text`, `target_audience`)에 대해 `converted_text`, `target_audience`, `original_text` 반환 (`422`/`500` 에러 처리 포함)
+- [x] `GET /docs` → Swagger UI 정상 접근
+- [x] CORS 설정 및 정적 페이지(`index.html`) 라우팅 정상 동작
 
 ### 프론트엔드 검증
 - [ ] 원문 입력 및 수신 대상 4종 단일 선택 토글 동작
@@ -141,3 +141,7 @@ biztalk_antigravity/
 * 모든 변경사항이 발생하면 (예를 들어 기능이나 요구사항이 변경 되거나, 화면명세가 변경되거나, Source Code가 변경 되거나 라이브러리 버전이 변경되면) 관련된 markdown 문서들도 반드시 업데이트 합니다. 
 * 구현이 완료된 사항들은 `@PRD_업무말투변환기.md\2. 완료 체크리스트`에 모두 체크표시를 해서 완료 되었음을 반드시 표시하세요.
 * `@PRD_업무말투변환기.md > 8. 단계별 구현 순서` 에서도 단계별로 구현이 완료되면 체크표시를 해서 완료 되었음을 반드시 표시하세요.
+
+## 7. Plan 수립한 결과를 plans/ 폴더에 md 형식으로 저장하세요.
+* 단계별 구현을 요청하면 먼저 단계별 plan markdown 문서를 @plans/ 폴더 아래에 작성하세요.
+* plan을 먼저 작성하고 반드시 확인을 받으세요.
